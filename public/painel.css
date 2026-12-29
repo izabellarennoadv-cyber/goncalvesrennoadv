@@ -1,0 +1,36 @@
+body { background: var(--mm); color: var(--ma); --ink: var(--ma); --ac: var(--vi); --l2: var(--vi); --ln: rgba(94, 31, 42, .3); color-scheme: light; }
+header { --ln: rgba(201, 162, 77, .34); --l2: var(--fo); }
+main > section { background: none; padding: 48px 24px 96px; }
+.entrada { min-height: 100svh; display: grid; place-content: center; justify-items: center; gap: 36px; padding: 32px 20px; background: var(--ma); color: var(--mm); --ac: var(--ou); --l2: var(--fo); --bg: var(--ma); }
+.entrada[hidden], [hidden] { display: none !important; }
+.entrada form { width: min(400px, calc(100vw - 40px)); }
+.entrada h1, #p-lista h1 { font-size: 44px; }
+.entrada h1 { margin-bottom: 28px; }
+#p-lista h2 { font-size: 28px; margin: 44px 0 14px; }
+button { font: inherit; cursor: pointer; }
+.bt { border: 0; margin-top: 0; }
+#app .bt, dialog .bt { background: var(--vi); color: var(--fo); }
+#app .bt.sec { background: none; color: var(--vi); box-shadow: inset 0 0 0 1px var(--vi); }
+.bt:disabled { opacity: .55; cursor: default; }
+.tl { background: none; border: 0; min-height: 44px; padding: 0 4px; color: var(--l2); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.conta { display: flex; gap: 20px; }
+.linha { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.fila { list-style: none; border-top: 1px solid var(--ln); }
+.fila li { border-bottom: 1px solid var(--ln); }
+.fila button { width: 100%; text-align: left; background: none; border: 0; padding: 16px 0; color: inherit; display: grid; grid-template-columns: 150px 1fr auto; gap: 4px 24px; align-items: baseline; }
+.fila span { color: var(--vi); } .fila b { font: 500 22px/1.25 var(--d); } .fila button:hover b { color: var(--vi); }
+.fila .vazio { padding: 16px 0; }
+.ed { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 48px; margin-top: 16px; align-items: start; }
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; } .par > div { display: grid; }
+#dc { margin-bottom: 22px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: center; margin-top: 16px; }
+.msg, .erro { min-height: 1.6em; } .erro { margin-bottom: 8px; } .entrada .erro { color: var(--fo); } dialog .erro, .msg.ruim { color: var(--vi); font-weight: 700; }
+.previa { position: sticky; top: 96px; max-height: calc(100vh - 120px); overflow: auto; background: var(--mm); border: 1px solid var(--ln); }
+.previa section { padding: 32px 28px; } .previa h1 { font-size: 36px; } .previa .cab { padding-bottom: 32px; } .previa .cab .lk { display: none; } .previa .nt { border: 0; padding: 24px 28px; } .previa .tx h2 { font-size: 26px; margin: 28px 0 8px; }
+dialog { border: 0; border-radius: 4px; background: var(--mm); color: var(--ma); padding: 32px; width: min(460px, calc(100vw - 32px)); } dialog::backdrop { background: rgba(46, 26, 26, .7); } dialog h2 { font-size: 30px; margin-bottom: 18px; }
+@media (max-width: 900px) {
+  .ed, .par { grid-template-columns: minmax(0, 1fr); } .previa { position: static; max-height: none; }
+  .fila button { grid-template-columns: minmax(0, 1fr); }
+  header { height: auto; min-height: 72px; flex-wrap: wrap; padding-block: 8px; }
+}
+.previa .cab { --ink: var(--mm); }
