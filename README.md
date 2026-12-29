@@ -8,7 +8,7 @@ Site estático em `public/`, sem etapa de build. O informativo jurídico e o log
 - `public/config.js`: endereço e chave pública do Supabase
 - `public/supabase.js`: supabase-js 2.121.0
 - `banco/`: tabelas e regras de acesso
-- `vercel.json` e `public/_headers`: cabeçalhos de segurança (Vercel e Cloudflare Pages)
+- `wrangler.jsonc` e `public/_headers`: publicação e cabeçalhos de segurança na Cloudflare
 
 ## Acesso dos sócios
 
