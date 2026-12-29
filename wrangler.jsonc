@@ -2,5 +2,12 @@
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "goncalvesrennoadv",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public" },
+  "workers_dev": true,
+  "preview_urls": true,
+  // Cada publicação substitui a lista de domínios inteira por esta. Mantenha os dois aqui.
+  "routes": [
+    { "pattern": "goncalvesrenno.com.br", "custom_domain": true },
+    { "pattern": "www.goncalvesrenno.com.br", "custom_domain": true }
+  ]
 }
